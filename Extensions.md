@@ -1,6 +1,6 @@
 ## Support for load testing other protocols, reporting etc
 
-### [locust-plugins](https://github.com/SvenskaSpel/locust-plugins/)
+[locust-plugins](https://github.com/SvenskaSpel/locust-plugins/)
 
 * request logging & graphing
 * new protocols like websockets, selenium/webdriver, http users that load html page resources

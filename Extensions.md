@@ -15,7 +15,7 @@
 
 ## Automatically translate a browser recording (HAR file) to a locustfile
 
-[Transformer](https://transformer.readthedocs.io/en/latest/)
+[HAR Transformer](https://transformer.readthedocs.io/en/latest/)
 
 ## Workers written in other languages than Python
 

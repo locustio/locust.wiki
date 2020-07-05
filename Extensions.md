@@ -1,4 +1,4 @@
-## Support for other User protocols, reporting etc
+## Support for load testing other protocols, reporting etc
 
 [locust-plugins](https://github.com/SvenskaSpel/locust-plugins/)
 

@@ -2,7 +2,7 @@ Welcome to the Locust wiki!
 
 This serves as a community maintained knowledgebase for Locust, augmenting the [official documentation](https://docs.locust.io/en/stable/).
 
-[[Articles]] - Blog posts with reviews & walkthroughs of how to use Locust in various use cases.
+[[Articles]] - Blog posts with reviews & walkthroughs of how to run Locust in various use cases
 
 [[Extensions]] - Third party extensions and tools
 

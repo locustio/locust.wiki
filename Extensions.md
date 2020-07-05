@@ -13,7 +13,7 @@
 
 [locust-swarm](https://github.com/SvenskaSpel/locust-swarm/)
 
-## Automatically translate a browser recording (HAR file) to a locustfile
+## Automatically translate a browser recording (HAR-file) to a locustfile
 
 [HAR Transformer](https://transformer.readthedocs.io/en/latest/)
 

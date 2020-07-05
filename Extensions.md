@@ -2,18 +2,18 @@
 
 ### [locust-plugins](https://github.com/SvenskaSpel/locust-plugins/)
 
-* listeners (request logging & graphing)
-* users (new protocols like websockets, selenium/webdriver, http users that load html page resources)
+* request logging & graphing
+* new protocols like websockets, selenium/webdriver, http users that load html page resources
 * readers (ways to get test data into your tests) - currently implemented CSV and MongoDB
 * wait time (custom wait time functions)
 * debug (support for running a single user in the debugger)
 * checks (adds command line parameters to set locust exit code based on requests/s, error percentage and average response times)
 
-## Automate distributed runs with no manual steps
+## Automate distributed runs over SSH with no manual steps
 
 [locust-swarm](https://github.com/SvenskaSpel/locust-swarm/)
 
-## Using other languages
+## Workers written in other languages than Python
 
 A Locust master and a Locust worker communicate by exchanging `msgpack <http://msgpack.org/>`_ messages, which is
 supported by many languages. So, you can write your User tasks in any languages you like. For convenience, some

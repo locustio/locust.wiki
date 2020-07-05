@@ -1,5 +1,7 @@
 Add things that you ran into and solved here!
 
+If you have questions about Locust that are not answered here, please check [StackOverflow](https://stackoverflow.com/questions/tagged/locust), or post your question there. This wiki is not for asking questions but for answering them :)
+
 ...
 
-[Check the list of issues (a lot of issues are just questions)](https://github.com/locustio/locust/issues?q=is%3Aissue%20)
+[Check the list of issues (a lot of questions/misunderstandings are filed as issues)](https://github.com/locustio/locust/issues?q=is%3Aissue%20)

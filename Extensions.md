@@ -1,6 +1,13 @@
 ## Support for load testing other protocols, reporting etc
 
-[locust-plugins](https://github.com/SvenskaSpel/locust-plugins/)
+### [locust-plugins](https://github.com/SvenskaSpel/locust-plugins/)
+
+* listeners (request logging & graphing)
+* users (new protocols like websockets, selenium/webdriver, http users that load html page resources)
+* readers (ways to get test data into your tests) - currently implemented CSV and MongoDB
+* wait time (custom wait time functions)
+* debug (support for running a single user in the debugger)
+* checks (adds command line parameters to set locust exit code based on requests/s, error percentage and average response times)
 
 ## Automate distributed runs with no manual steps
 

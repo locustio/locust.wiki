@@ -4,4 +4,4 @@ This serves as a community maintained FAQ/knowledgebase for Locust, augmenting t
 
 If you have questions about Locust that are not answered here, please check [StackOverflow](https://stackoverflow.com/questions/tagged/locust), or post your question there. This wiki is not for asking questions but for answering them :)
 
-[What others have written about Locust]
+[[Articles]] - Blog posts etc on how to use/extend Locust.

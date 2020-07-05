@@ -1,10 +1,10 @@
-## Blog posts, videos etc about Locust
+### Blog posts, videos etc about Locust
 
 [Load tests with Kubernetes & Raspberry Pi](https://www.dinofizzotti.com/blog/2020-07-04-raspberry-pi-cluster-part-3-running-load-tests-with-kubernetes-and-locust/)
 
 [An introduction to Locust for JMeter users](https://howardosborne.github.io/locust_for_jmeter_users/)
 
-## Old stuff (not updated for Locust 1.0, so some code may need updating)
+### Old stuff (not updated for Locust 1.0, so some code may need updating)
 
 [An Intro to Load Testing with Locust and Python](https://www.youtube.com/watch?v=uvs4cq6JCeU) (2019/10/01)
 

@@ -4,4 +4,6 @@ This serves as a community maintained knowledgebase for Locust, augmenting the [
 
 [[Articles]] - Blog posts with reviews & walkthroughs of how to use Locust in various use cases.
 
+[[Addons]] - Third party extensions and tools
+
 [[FAQ]] - Common questions about Locust answered here

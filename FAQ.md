@@ -1,4 +1,4 @@
-Add things that you ran into and solved here!
+Add things that you ran into and solved here! Anyone with a GitHub account can contribute!
 
 If you have questions about Locust that are not answered here, please check [StackOverflow](https://stackoverflow.com/questions/tagged/locust), or post your question there. This wiki is not for asking questions but for answering them :)
 

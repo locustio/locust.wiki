@@ -6,7 +6,7 @@ How do I...
 
 Q. ... clear cookies, to make the next task iteration seem like a new user to my system under test?
 
-A. `self.client.cookies.clear()`
+A. Call `self.client.cookies.clear()` at the end of your task.
 
 Q. ... quickly create a Locust file based on a recorded browser session
 

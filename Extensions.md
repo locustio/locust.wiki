@@ -13,6 +13,10 @@
 
 [locust-swarm](https://github.com/SvenskaSpel/locust-swarm/)
 
+## Automatically translate a browser recording (HAR file) to a locustfile
+
+[Transformer](https://transformer.readthedocs.io/en/latest/)
+
 ## Workers written in other languages than Python
 
 A Locust master and a Locust worker communicate by exchanging `msgpack <http://msgpack.org/>`_ messages, which is

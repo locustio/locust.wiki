@@ -9,3 +9,5 @@
 [An Intro to Load Testing with Locust and Python](https://www.youtube.com/watch?v=uvs4cq6JCeU) (2019/10/01)
 
 [Load testing with Locust](https://www.youtube.com/watch?v=XjSEgiFDARw) (2018)
+
+[Elastic Beanstalk load testing with Locust](https://aws.amazon.com/blogs/devops/using-locust-on-aws-elastic-beanstalk-for-distributed-load-generation-and-testing/)

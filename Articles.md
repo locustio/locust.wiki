@@ -10,4 +10,4 @@
 
 [Load testing with Locust](https://www.youtube.com/watch?v=XjSEgiFDARw) (2018)
 
-[Elastic Beanstalk load testing with Locust](https://aws.amazon.com/blogs/devops/using-locust-on-aws-elastic-beanstalk-for-distributed-load-generation-and-testing/)
+[Elastic Beanstalk load testing with Locust](https://aws.amazon.com/blogs/devops/using-locust-on-aws-elastic-beanstalk-for-distributed-load-generation-and-testing/) (2016)

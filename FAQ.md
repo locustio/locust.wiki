@@ -17,10 +17,10 @@ Q. ... increase my request rate/RPS?
 
 Q. ... clear cookies, to make the next task iteration seem like a new user to my system under test?
 
-A. Call `self.client.cookies.clear()` at the end of your task.
+> Call `self.client.cookies.clear()` at the end of your task.
 
 Q. ... create a Locust file based on a recorded browser session?
 
-A. Try using [Transformer](https://transformer.readthedocs.io/)
+> Try using [Transformer](https://transformer.readthedocs.io/)
 
 [Check the list of issues (a lot of questions/misunderstandings are filed as issues)](https://github.com/locustio/locust/issues?q=is%3Aissue%20)

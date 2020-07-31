@@ -12,8 +12,8 @@ Q. ... increase my request rate/RPS?
 > * configuration (e.g. max threads for your web server)
 > * back end response times (e.g. DB)
 > 3. If Locust is complaining about high CPU usage on its side
-> * Run Locust distributed to utilize multiple cores & multiple machines
-> * Try switching to FastHttpUser to reduce CPU usage
+> * Run Locust [distributed](https://docs.locust.io/en/stable/running-locust-distributed.html) to utilize multiple cores & multiple machines
+> * Try switching to [FastHttpUser](https://docs.locust.io/en/stable/increase-performance.html#increase-performance) to reduce CPU usage
 
 Q. ... clear cookies, to make the next task iteration seem like a new user to my system under test?
 

@@ -4,7 +4,7 @@ If you have questions about Locust that are not answered here, please check [Sta
 
 How do I...
 
-Q. ... increase my request rate/RPS?
+Increase my request rate/RPS
 
 > 1. Increase the number of users. In order to fully utilize your target system you may need a lot of simultaneous users.
 > 2. If response times are unexpectedly high and/or increasing as the number of users go up, then you have probably saturated the system you are testing and need to dig into why. This is not really a Locust problem, but here are some things you may want to check:
@@ -15,11 +15,11 @@ Q. ... increase my request rate/RPS?
 > * Run Locust [distributed](https://docs.locust.io/en/stable/running-locust-distributed.html) to utilize multiple cores & multiple machines
 > * Try switching to [FastHttpUser](https://docs.locust.io/en/stable/increase-performance.html#increase-performance) to reduce CPU usage
 
-Q. ... clear cookies, to make the next task iteration seem like a new user to my system under test?
+Clear cookies, to make the next task iteration seem like a new user to my system under test
 
 > Call `self.client.cookies.clear()` at the end of your task.
 
-Q. ... create a Locust file based on a recorded browser session?
+Create a Locust file based on a recorded browser session
 
 > Try using [Transformer](https://transformer.readthedocs.io/)
 

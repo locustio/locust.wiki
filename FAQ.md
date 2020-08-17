@@ -4,6 +4,10 @@ If you have questions about Locust that are not answered here, please check [Sta
 
 How do I...
 
+Sort out installation issues
+
+> See [[Installation]]
+
 Increase my request rate/RPS
 
 > 1. Increase the number of users. In order to fully utilize your target system you may need a lot of simultaneous users.

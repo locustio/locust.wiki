@@ -8,6 +8,6 @@ Windows
 
 > https://stackoverflow.com/questions/61592069/locust-is-not-installing-on-my-windows-10-for-load-testing
 
-Installation works, but the **locust** command is not available
+Installation works, but the `locust` command is not available
 
-> make sure your Python script directory is in your PATH variable
+> make sure your Python script directory is mentioned in your PATH variable

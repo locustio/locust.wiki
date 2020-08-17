@@ -19,5 +19,5 @@ Many operating systems by default set a low limit for the maximum number of file
 can be open at the same time.
 
 Locust will try to adjust this automatically for you, but in a lot of cases your 
-operating system will not allow it (in which case you will get a warning in the log), 
-so you need to do it manually. How to do this depends on your operating system you might find some useful information here: https://www.tecmint.com/increase-set-open-file-limits-in-linux/
+operating system will not allow it (in which case you will get a warning in the log). 
+Instead you will have to do it manually. How to do this depends on your operating system you might find some useful information here: https://www.tecmint.com/increase-set-open-file-limits-in-linux/

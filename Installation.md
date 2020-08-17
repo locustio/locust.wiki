@@ -1,4 +1,4 @@
-Some common installation issues:
+# Some common installation issues
 
 psutil/_psutil_common.c:9:10: fatal error: Python.h: No such file or directory
 

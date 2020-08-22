@@ -8,7 +8,7 @@
 
 > https://stackoverflow.com/questions/61592069/locust-is-not-installing-on-my-windows-10-for-load-testing
 
-## Installation works, but the `locust` command is not available
+## Installation works, but the `locust` command is not found
 
 > Perhaps you got a message saying "The script locust is installed in '...' which is not on PATH"? Add that directory to your PATH environment variable.
 

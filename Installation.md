@@ -10,7 +10,7 @@
 
 ## Installation works, but the `locust` command is not available
 
-> make sure your Python script directory is mentioned in your PATH variable
+> Perhaps you got a message saying "The script locust is installed in '...' which is not on PATH"? Add that directory to your PATH environment variable.
 
 ## Increasing Maximum Number of Open Files Limit
 

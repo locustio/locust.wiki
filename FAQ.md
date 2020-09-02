@@ -18,7 +18,7 @@ How do I...
 > 3. If Locust is complaining about high CPU usage on its side
 > * Run Locust [distributed](https://docs.locust.io/en/stable/running-locust-distributed.html) to utilize multiple cores & multiple machines
 > * Try switching to [FastHttpUser](https://docs.locust.io/en/stable/increase-performance.html#increase-performance) to reduce CPU usage
-
+> 4. If you are using a custom client (not HttpUser or FastHttpUser), make sure any client library you are using is gevent-friendly, otherwise it will block the entire Python process (essentially limiting you to one user per worker)
 ### Clear cookies, to make the next task iteration seem like a new user to my system under test
 
 > Call `self.client.cookies.clear()` at the end of your task.

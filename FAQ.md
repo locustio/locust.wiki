@@ -28,4 +28,15 @@ How do I...
 
 > Try using [Transformer](https://transformer.readthedocs.io/)
 
+### How to run a Docker container of Locust in Windows Subsystem for Linux (Windows 10 users)?
+
+>  If you use WSL on a Windows computer, then you need one extra step than the ["docker run ..." command]( https://docs.locust.io/en/stable/running-locust-docker.html): copy your locusttest1.py to a folder in a Windows path on your WSL and mount that folder instead of your normal WSL folder:
+
+```
+$ mkdir /c/Users/[YOUR_Windows_USER]/Documents/Locust/
+$ cp ~/path/to/locusttest1.py /c/Users/[YOUR_Windows_USER]/Documents/Locust/
+$ docker run -p 8089:8089 -v /c/Users/[YOUR_Windows_USER]/Documents/Locust/:/mnt/locust locustio/locust:1.3.1 -f /mnt/locust/locusttest1.py
+
+```
+
 [Check the list of issues (a lot of questions/misunderstandings are filed as issues)](https://github.com/locustio/locust/issues?q=is%3Aissue%20)

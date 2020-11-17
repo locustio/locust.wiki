@@ -24,6 +24,10 @@ How do I...
 
 > Call `self.client.cookies.clear()` at the end of your task.
 
+### Control headers or other things about my HTTP requests
+
+> Locust's client in `HttpUser` inherits from [requests](https://requests.readthedocs.io/en/master/) and the vast majority of parameters and methods for requests should just work with Locust. Check out the docs and Stack Overflow answers for requests first and then ask on Stack Overflow for additional Locust specific help if necessary. 
+
 ### Create a Locust file based on a recorded browser session
 
 > Try using [Transformer](https://transformer.readthedocs.io/)

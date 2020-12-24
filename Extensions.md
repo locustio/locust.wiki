@@ -1,38 +1,35 @@
 ## Support for load testing other protocols, reporting etc
 
-[locust-plugins](https://github.com/SvenskaSpel/locust-plugins/)
+* [locust-plugins](https://github.com/SvenskaSpel/locust-plugins/)
 
-* request logging & graphing
-* new protocols like websockets, selenium/webdriver, http users that load html page resources
-* readers (ways to get test data into your tests)
-* wait time (custom wait time functions)
-* debug (support for running a single user in the debugger)
-* checks (adds command line parameters to set locust exit code based on requests/s, error percentage and average response times)
+  * request logging & graphing
+  * new protocols like websockets, selenium/webdriver, http users that load html page resources
+  * readers (ways to get test data into your tests)
+  * wait time (custom wait time functions)
+  * debug (support for running a single user in the debugger)
+  * checks (adds command line parameters to set locust exit code based on requests/s, error percentage and average response times)
 
 ## Automate distributed runs over SSH with no manual steps
 
-[locust-swarm](https://github.com/SvenskaSpel/locust-swarm/)
+* [locust-swarm](https://github.com/SvenskaSpel/locust-swarm/)
 
 ## Automatically translate a browser recording (HAR-file) to a locustfile
 
-[HAR Transformer](https://transformer.readthedocs.io/en/latest/)
+* [HAR Transformer](https://transformer.readthedocs.io/en/latest/)
 
 ## Workers written in other languages than Python
 
-A Locust master and a Locust worker communicate by exchanging `msgpack <http://msgpack.org/>`_ messages, which is
+A Locust master and a Locust worker communicate by exchanging [msgpack](http://msgpack.org/) messages, which is
 supported by many languages. So, you can write your User tasks in any languages you like. For convenience, some
 libraries do the job as a worker runner. They run your User tasks, and report to master regularly.
 
-[Boomer](https://github.com/myzhan/boomer/) - Go
-
-[Locust4j](https://github.com/myzhan/locust4j) - Java
-
-[Swarm](https://github.com/anhldbk/swarm>) - Java
+* [Boomer](https://github.com/myzhan/boomer/) - Go
+* [Locust4j](https://github.com/myzhan/locust4j) - Java
+* [Swarm](https://github.com/anhldbk/swarm>) - Java
 
 ## Configuration Management
 
-[tinx.locust](https://github.com/tinx/ansible-role-locust) - an Ansible role to install, configure and
+* [ansible-role-locust](https://github.com/tinx/ansible-role-locust) - an Ansible role to install, configure and
 control Locust as a systemd service, or to build Locust docker images using ansible-container. Also
 manages locustfiles and accompanying test data.
-
-[locust_slave](https://github.com/tinx/locust_slave) - an Ansible role to manage Locust slave instances.
+* [locust_slave](https://github.com/tinx/locust_slave) - an Ansible role to manage Locust slave instances.

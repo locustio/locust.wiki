@@ -14,8 +14,8 @@ How do I...
 > 2. If response times are unexpectedly high and/or increasing as the number of users go up, then you have probably saturated the system you are testing and need to dig into why. This is not really a Locust problem, but here are some things you may want to check:
 > * resource utilization (e.g. CPU, memory & network. Check these metrics on the locust side as well)
 > * configuration (e.g. max threads for your web server)
-> * DNS performance/flood protection (locust will normally make at least one DNS Request per User)
 > * back end response times (e.g. DB)
+> * Client side DNS performance/flood protection (Locust will normally make at least one DNS Request per User)
 > 3. If Locust is complaining about high CPU usage on its side
 > * Run Locust [distributed](https://docs.locust.io/en/stable/running-locust-distributed.html) to utilize multiple cores & multiple machines
 > * Try switching to [FastHttpUser](https://docs.locust.io/en/stable/increase-performance.html#increase-performance) to reduce CPU usage

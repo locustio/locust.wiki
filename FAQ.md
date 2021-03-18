@@ -15,7 +15,7 @@ How do I...
 > * resource utilization (e.g. CPU, memory & network. Check these metrics on the locust side as well)
 > * configuration (e.g. max threads for your web server)
 > * back end response times (e.g. DB)
-> * Client side DNS performance/flood protection (Locust will normally make at least one DNS Request per User)
+> * client side DNS performance/flood protection (Locust will normally make at least one DNS Request per User)
 > 3. If Locust is complaining about high CPU usage on its side
 > * Run Locust [distributed](https://docs.locust.io/en/stable/running-locust-distributed.html) to utilize multiple cores & multiple machines
 > * Try switching to [FastHttpUser](https://docs.locust.io/en/stable/increase-performance.html#increase-performance) to reduce CPU usage

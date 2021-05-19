@@ -1,5 +1,7 @@
 ### Blog posts, videos etc about Locust
 
+[Introduction to Locust by @cyberw](https://www.youtube.com/watch?v=Ok4x2LIbEEY&t=101s)
+
 [Load tests with Kubernetes & Raspberry Pi](https://www.dinofizzotti.com/blog/2020-07-04-raspberry-pi-cluster-part-3-running-load-tests-with-kubernetes-and-locust/)
 
 [An introduction to Locust for JMeter users](https://howardosborne.github.io/locust_for_jmeter_users/)

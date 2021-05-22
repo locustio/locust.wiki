@@ -47,5 +47,15 @@ $ cp ~/path/to/locusttest1.py /c/Users/[YOUR_Windows_USER]/Documents/Locust/
 $ docker run -p 8089:8089 -v /c/Users/[YOUR_Windows_USER]/Documents/Locust/:/mnt/locust locustio/locust:1.3.1 -f /mnt/locust/locusttest1.py
 
 ```
+### How to run locust on custom endpoint
+
+> Prefix the the endpoint to all `@app.route` definitions in `locust/web.py` file & also change as follows (where `/locust` is new endpoint)
+   
+   `app = Flask(__name__, static_url_path='/locust')`
+
+> Change the entries of static content location in file `locust/templates/index.html`.
+
+   Eg: `<link rel="shortcut icon" href="{{ url_for('static', filename='img/favicon.ico') }}" type="image/x-icon"/>`
+
 
 [Check the list of issues (a lot of questions/misunderstandings are filed as issues)](https://github.com/locustio/locust/issues?q=is%3Aissue%20)

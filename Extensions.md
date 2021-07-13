@@ -25,7 +25,6 @@ libraries do the job as a worker runner. They run your User tasks, and report to
 
 * [Boomer](https://github.com/myzhan/boomer/) - Go
 * [Locust4j](https://github.com/myzhan/locust4j) - Java
-* [Swarm](https://github.com/anhldbk/swarm) - Java
 
 ## Configuration Management
 

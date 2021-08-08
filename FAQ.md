@@ -21,7 +21,7 @@ How do I...
 > * Try switching to [FastHttpUser](https://docs.locust.io/en/stable/increase-performance.html#increase-performance) to reduce CPU usage
 > 4. If you are using a custom client (not HttpUser or FastHttpUser), make sure any client library you are using is gevent-friendly, otherwise it will block the entire Python process (essentially limiting you to one user per worker)
 
-### Resolve errors that occur during load (error 5xx, etc)
+### Resolve errors that occur during load (error 5xx, Connection aborted, Connection reset by peer, etc)
 
 > Check your server logs. If it works at low load then it is almost certainly not a Locust issue, but an issue with the system you are testing.
 

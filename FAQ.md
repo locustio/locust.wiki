@@ -16,7 +16,7 @@ How do I...
 > * configuration (e.g. max threads for your web server)
 > * back end response times (e.g. DB)
 > * client side DNS performance/flood protection (Locust will normally make at least one DNS Request per User)
-> 3. If Locust is complaining about high CPU usage on its side (`WARNING/root: CPU usage above 90%! ...`)
+> 3. If Locust is logs a warning about high CPU usage on its side (`WARNING/root: CPU usage above 90%! ...`)
 > * Run Locust [distributed](https://docs.locust.io/en/stable/running-locust-distributed.html) to utilize multiple cores & multiple machines
 > * Try switching to [FastHttpUser](https://docs.locust.io/en/stable/increase-performance.html#increase-performance) to reduce CPU usage
 > 4. If you are using a custom client (not HttpUser or FastHttpUser), make sure any client library you are using is gevent-friendly, otherwise it will block the entire Python process (essentially limiting you to one user per worker)

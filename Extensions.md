@@ -35,4 +35,4 @@ manages locustfiles and accompanying test data.
 
 ## AWS integration
 
-[AWS/ECR Locust Load Testing](https://github.com/lucashfreitas/aws-locust-load-testing)
+[AWS/ECR-based Locust runs](https://github.com/lucashfreitas/aws-locust-load-testing)

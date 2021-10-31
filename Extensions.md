@@ -32,3 +32,7 @@ libraries do the job as a worker runner. They run your User tasks, and report to
 control Locust as a systemd service, or to build Locust docker images using ansible-container. Also
 manages locustfiles and accompanying test data.
 * [locust_slave](https://github.com/tinx/locust_slave) - an Ansible role to manage Locust slave instances.
+
+## AWS integration
+
+[AWS Locust Load Testing](https://github.com/lucashfreitas/aws-locust-load-testing)

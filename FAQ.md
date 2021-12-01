@@ -21,7 +21,7 @@ How do I...
 > * Try switching to [FastHttpUser](https://docs.locust.io/en/stable/increase-performance.html#increase-performance) to reduce CPU usage
 > 4. If you are using a custom client (not HttpUser or FastHttpUser), make sure any client library you are using is gevent-friendly, otherwise it will block the entire Python process (essentially limiting you to one user per worker)
 
-> Note: Hatch rate/ramp up is irrelevant for your peak load/throughput, it only changes how fast you get there (people keep asking about this for some reason).
+> Note: Hatch rate/ramp up does not change peak load, it only changes how fast you get there (people keep asking about this for some reason).
 
 ### Resolve errors that occur during load (error 5xx, Connection aborted, Connection reset by peer, etc)
 

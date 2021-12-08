@@ -7,6 +7,8 @@
 
 [An introduction to Locust for JMeter users](https://howardosborne.github.io/locust_for_jmeter_users/)
 
+[bol.com Podcast: Load testing with Locust](https://techlab.bol.com/load-testing-with-locust-podcast/)
+
 ### Old stuff (not updated for Locust 1.0, so some code may need updating)
 
 [An Intro to Load Testing with Locust and Python](https://www.youtube.com/watch?v=uvs4cq6JCeU) (2019/10/01)

@@ -1,7 +1,7 @@
 ### Blog posts, videos etc about Locust
 [A video introduction to Locust by @cyberw](https://www.youtube.com/watch?v=Ok4x2LIbEEY&t=101s)
 
-[Load Amazon EKS with Locust](https://aws.amazon.com/blogs/containers/load-testing-your-workload-running-on-amazon-eks-with-locust/)
+[Load testing Amazon EKS with Locust](https://aws.amazon.com/blogs/containers/load-testing-your-workload-running-on-amazon-eks-with-locust/)
 
 [An introduction to Locust and comparison with JMeter and Gatling](https://dev.solita.fi/2021/04/23/performance-testing-with-locust.html)
 

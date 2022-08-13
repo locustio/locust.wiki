@@ -1,7 +1,7 @@
 ### Blog posts, videos etc about Locust
 [A video introduction to Locust by @cyberw](https://www.youtube.com/watch?v=Ok4x2LIbEEY&t=101s)
 
-[Locust Load testing using GKE](https://cloud.google.com/architecture/distributed-load-testing-using-gke)
+[Locust load testing using GKE](https://cloud.google.com/architecture/distributed-load-testing-using-gke)
 
 [Load testing Amazon EKS with Locust](https://aws.amazon.com/blogs/containers/load-testing-your-workload-running-on-amazon-eks-with-locust/)
 

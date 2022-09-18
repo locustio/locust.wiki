@@ -9,7 +9,7 @@
   * debug (support for running a single user in the debugger)
   * checks (adds command line parameters to set locust exit code based on requests/s, error percentage and average response times)
 
-## Automate distributed runs over SSH with no manual steps
+## Automate distributed runs over SSH
 
 * [locust-swarm](https://github.com/SvenskaSpel/locust-swarm/)
 

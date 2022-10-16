@@ -9,7 +9,7 @@
 While Locust itself is a pure Python package, it has some dependencies (e.g. gevent and geventhttpclient) that are compiled from C code. Pretty much all common platforms have binary packages on PyPi, but sometimes there is a new release that doesnt, or you are running on some exotic platform. You have two options:
 
 * Use `pip install --prefer-binary locust` to select a pre-compiled version of packages even if there is a more recent version available as source.
-* Fix the build (google the error message, ensure you have the appropriate build tools installed etc)
+* Fix the build! Try googling the error message for the specific package that failed (not Locust), ensure you have the appropriate build tools installed etc.
 
 ## Windows
 

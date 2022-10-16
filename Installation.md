@@ -4,6 +4,13 @@
 
 > https://stackoverflow.com/questions/63440765/locust-installation-error-using-pip3-error-command-errored-out-with-exit-statu
 
+## ERROR: Failed building wheel for xxx
+
+While Locust itself is a pure Python package, it has some dependencies (e.g. gevent and geventhttpclient) that are compiled from C code. Pretty much all common platforms have binary packages on PyPi, but sometimes there is a new release that doesnt, or you are running on some exotic platform. You have two options:
+
+* Use `pip install --prefer-binary locust` to select a pre-compiled version of packages even if there is a more recent version available as source.
+* Fix the build (google the error message, ensure you have the appropriate build tools installed etc)
+
 ## Windows
 
 > [https://stackoverflow.com/questions/61592069/locust-is-not-installing-on-my-windows-10-for-load-testing](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip)

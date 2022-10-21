@@ -24,3 +24,17 @@ While Locust itself is a pure Python package, it has some dependencies (e.g. gev
 > Every User/HTTP connection from Locust opens a new file (technically a file descriptor). Many operating systems by default set a low limit for the maximum number of files that can be open at the same time.
 >
 > Locust will try to adjust this automatically for you, but in a lot of cases your operating system will not allow it (in which case you will get a warning in the log). Instead you will have to do it manually. How to do this depends on your operating system, but you might find some useful information here: https://www.tecmint.com/increase-set-open-file-limits-in-linux/ and practical examples https://www.ibm.com/support/knowledgecenter/SS8NLW_11.0.2/com.ibm.discovery.es.in.doc/iiysiulimits.html
+
+## Deploy on local enviroment
+
+For those who want to deploy a local environment, follow the steps below.
+
+<h4>:construction: Work enviroment:</h4>
+<li>Create Python's enviroment: <b>py -m venv env</b></li> 
+<li>Activate the enviroment on WINDOWS: <b>env\Scripts\activate</b></li>
+<li>Activate the enviroment on MAC: <b>source env/bin/activate</b></li>
+<h4>:books: Dependencies</h4>
+<li>Install dependencies with: <b>pip3 install -r requirements.txt</b></li>
+<h4>:signal_strength: Load testing</h4>
+<li>Launch <b>locust -f scripts/locustfile.py</b></li>
+<li>Open <b>http://localhost:8089/</b> on your browser</li>

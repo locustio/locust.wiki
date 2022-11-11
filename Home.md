@@ -9,3 +9,5 @@ This serves as a community maintained knowledgebase for Locust, augmenting the [
 [[FAQ]] - Common questions about Locust answered here
 
 Want to contribute to Locust? Check out some of the most active issues here: https://github.com/locustio/locust/issues?q=is%3Aissue+is%3Aopen+sort%3Areactions-%2B1-desc
+
+If you're looking for software testing courses, you can find them [here](https://skillcombo.com/courses/development/software-testing/).

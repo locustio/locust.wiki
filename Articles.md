@@ -5,6 +5,8 @@
 
 [Load testing Amazon EKS with Locust](https://aws.amazon.com/blogs/containers/load-testing-your-workload-running-on-amazon-eks-with-locust/)
 
+[Locust reporting using Report Portal](https://github.com/SamPosh/locust-report-portal) 
+
 [An introduction to Locust and comparison with JMeter and Gatling](https://dev.solita.fi/2021/04/23/performance-testing-with-locust.html)
 
 [Load tests with Kubernetes & Raspberry Pi](https://www.dinofizzotti.com/blog/2020-07-04-raspberry-pi-cluster-part-3-running-load-tests-with-kubernetes-and-locust/)

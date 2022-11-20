@@ -13,7 +13,7 @@ While Locust itself is a pure Python package, it has some dependencies (e.g. gev
 
 ## Windows
 
-> [https://stackoverflow.com/questions/61592069/locust-is-not-installing-on-my-windows-10-for-load-testing](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip)
+> [https://stackoverflow.com/questions/61592069/locust-is-not-installing-on-my-windows-10-for-load-testing](https://stackoverflow.com/questions/61592069/locust-is-not-installing-on-my-windows-10-for-load-testing)
 
 ## Installation works, but the `locust` command is not found
 

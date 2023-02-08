@@ -15,6 +15,8 @@
 
 [bol.com Podcast: Load testing with Locust](https://techlab.bol.com/load-testing-with-locust-podcast/)
 
+[Load-Testing on z/OS Mainframes with Locust](https://medium.com/theropod/swarming-stressed-servers-open-source-load-testing-on-z-os-mainframes-with-locust-42a1d5e3363e)
+
 ### Old stuff (not updated for Locust 1.0, so some code may need updating)
 
 [An Intro to Load Testing with Locust and Python](https://www.youtube.com/watch?v=uvs4cq6JCeU) (2019/10/01)

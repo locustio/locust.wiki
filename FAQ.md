@@ -60,5 +60,11 @@ $ docker run -p 8089:8089 -v /c/Users/[YOUR_Windows_USER]/Documents/Locust/:/mnt
 
    Eg: `<link rel="shortcut icon" href="{{ url_for('static', filename='img/favicon.ico') }}" type="image/x-icon"/>`
 
+### Locust web UI doesn't show my tasks running, says 0 RPS
 
+Locust only knows what you're doing when you tell it. There are [Event Hooks](https://docs.locust.io/en/stable/api.html#events) that you use to tell Locust what's going on in your code. If you use Locust's `HttpUser` and then use `self.client` to make http calls, the proper events are normally fired for you automatically, making less work for you unless you want to override the default events.
+
+If you use the plain `User` or use `HttpUser` and you're not using `self.client` to make http calls, Locust will not fire events for you. You will have to fire events yourself. See [the Locust docs](https://docs.locust.io/en/stable/testing-other-systems.html) for examples.
+
+### Other questions and issues
 [Check the list of issues (a lot of questions/misunderstandings are filed as issues)](https://github.com/locustio/locust/issues?q=is%3Aissue%20)

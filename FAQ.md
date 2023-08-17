@@ -66,5 +66,9 @@ Locust only knows what you're doing when you tell it. There are [Event Hooks](ht
 
 If you use the plain `User` or use `HttpUser` and you're not using `self.client` to make http calls, Locust will not fire events for you. You will have to fire events yourself. See [the Locust docs](https://docs.locust.io/en/stable/testing-other-systems.html) for examples.
 
+### HTML Report is filled up with failed requests for long running tests
+
+https://github.com/locustio/locust/issues/2328
+
 ### Other questions and issues
 [Check the list of issues (a lot of questions/misunderstandings are filed as issues)](https://github.com/locustio/locust/issues?q=is%3Aissue%20)

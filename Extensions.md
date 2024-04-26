@@ -39,7 +39,7 @@ manages locustfiles and accompanying test data.
 
 [AWS/ECR-based Locust runs](https://github.com/lucashfreitas/aws-locust-load-testing)
 
-## HELM
+## Helm
 
 DeliveryHero maintains an extensive list of helm charts, including [one for locust](https://github.com/deliveryhero/helm-charts/tree/master/stable/locust).
 

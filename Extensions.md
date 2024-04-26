@@ -35,10 +35,6 @@ control Locust as a systemd service, or to build Locust docker images using ansi
 manages locustfiles and accompanying test data.
 * [locust_slave](https://github.com/tinx/locust_slave) - an Ansible role to manage Locust slave instances.
 
-## AWS integration
-
-[AWS/ECR-based Locust runs](https://github.com/lucashfreitas/aws-locust-load-testing)
-
 ## Helm
 
 DeliveryHero maintains an extensive list of helm charts, including [one for locust](https://github.com/deliveryhero/helm-charts/tree/master/stable/locust).

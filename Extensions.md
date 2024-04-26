@@ -1,3 +1,5 @@
+# 3rd party extensions
+
 ## Support for load testing other protocols, reporting etc
 
 * [locust-plugins](https://github.com/SvenskaSpel/locust-plugins/)
@@ -36,3 +38,11 @@ manages locustfiles and accompanying test data.
 ## AWS integration
 
 [AWS/ECR-based Locust runs](https://github.com/lucashfreitas/aws-locust-load-testing)
+
+## HELM
+
+DeliveryHero maintains an extensive list of helm charts, including [one for locust](https://github.com/deliveryhero/helm-charts/tree/master/stable/locust).
+
+## Kubernetes Operator
+
+AbdelrhmanHamouda has written a [Kubernetes Operator](https://github.com/AbdelrhmanHamouda/locust-k8s-operator) for Locust
